@@ -126,9 +126,44 @@
       <div class="timeline">
 
         <!-- Meta -->
+         <!-- Aetna / CVS Health -->
         <div class="timeline-item">
           <div class="timeline-logo-col">
-            <img src="./assets/meta-logo.jpg" alt="Meta" class="timeline-logo" />
+            <img src="./assets/aetna-logo.png" alt="Aetna CVS Health" class="timeline-logo" />
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-card-title">
+                <h2>Generative AI Engineer</h2>
+                <p class="timeline-company">Aetna (CVS Health Company) | Hartford, Connecticut</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">📅 Dec 2026 – Present</span>
+                <span class="timeline-type contract">Contract</span>
+              </div>
+            </div>
+            <p class="timeline-summary">Contributed to the design and development of enterprise <strong>Generative AI</strong> and multi-agent healthcare automation platforms on <strong>Google Cloud Platform (GCP)</strong>, enabling clinical operations and claims teams to streamline prior authorization reviews, medical coding validation, and member benefit inquiries.</p>
+            <ul class="timeline-bullets">
+              <li>Built net-new clinical RAG and multi-agent AI systems on <strong>GCP (Vertex AI, GKE, Cloud Run)</strong> using <strong>Python, FastAPI, and LangGraph</strong> for prior authorization automation.</li>
+              <li>Engineered hybrid vector and <strong>GraphRAG</strong> systems (Qdrant/PGVector) over EHR clinical summaries and medical ontologies (SNOMED CT, RxNorm, ICD-10/CPT).</li>
+              <li>Architected scalable LLM inference microservices and event-driven <strong>GCP Pub/Sub</strong> pipelines integrating AI agents with member eligibility and claims platforms.</li>
+              <li>Built persistent agent memory and tool-calling workflows to automate payer medical policy lookups and care management guidance.</li>
+              <li>Reverse-engineered legacy Oracle/PostgreSQL claims schemas and stored procedures, migrating datasets into <strong>BigQuery</strong> via Python and PySpark.</li>
+              <li>Deployed <strong>HIPAA-compliant</strong> AI workloads on GKE and Cloud Run using VPC Service Controls, IAM least-privilege policies, and Cloud KMS encryption.</li>
+              <li>Implemented clinician-in-the-loop approval gates and automated evaluation suites to monitor hallucination rates, retrieval drift, and latency.</li>
+              <li>Built responsive <strong>React/TypeScript</strong> clinical review apps backed by FastAPI REST APIs, automating deployments via Docker and GitHub Actions CI/CD.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>LangChain</span>
+              <span>GCP</span><span>Vertex AI</span><span>GKE</span><span>BigQuery</span>
+              <span>Qdrant</span><span>PGVector</span><span>PySpark</span><span>React</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-logo-col">
+            <img src="./assets/meta-logo.png" alt="Meta" class="timeline-logo" />
             <div class="timeline-line"></div>
           </div>
           <div class="timeline-card">
@@ -138,7 +173,7 @@
                 <p class="timeline-company">Meta (Facebook) | Menlo Park, California</p>
               </div>
               <div class="timeline-meta">
-                <span class="timeline-date">📅 Oct 2025 – Present</span>
+                <span class="timeline-date">📅 Jan 2026 – July 2026</span>
                 <span class="timeline-type contract">Contract</span>
               </div>
             </div>
@@ -540,7 +575,7 @@
       <div class="work-projects-grid">
         <div class="work-project-card">
           <div class="work-project-header">
-            <img src="./assets/meta-logo.jpg" alt="Meta" class="work-logo" />
+            <img src="./assets/meta-logo.png" alt="Meta" class="work-logo" />
             <div>
               <h2 class="work-project-title">UIGen Platform</h2>
               <p class="work-project-company">Meta (Facebook) — AI & LLM Systems</p>
@@ -583,15 +618,16 @@
 
       <img src="./assets/arrow.png" alt="Arrow" class="icon arrow" onclick="location.href='./#education'" />
     </section>
-
-    <!-- Education -->
+<!-- Education -->
     <section id="education" class="education-section">
       <p class="section__text__p1">My Background</p>
       <h1 class="title">Education</h1>
       <div class="edu-wrap">
         <div class="education-grid">
           <div class="edu-card">
-            <div class="edu-icon">🎓</div>
+            <div class="edu-icon" style="background: transparent; padding: 0;">
+              <img src="./assets/csu-logo.png" alt="Colorado State University" style="width: 52px; height: 52px; object-fit: contain; border-radius: 10px;" />
+            </div>
             <div>
               <h3>Master's Degree</h3>
               <p><strong>M.S. in Computer Science</strong> <span class="edu-muted">(AI & Machine Learning)</span></p>
@@ -600,7 +636,9 @@
             </div>
           </div>
           <div class="edu-card">
-            <div class="edu-icon">🎓</div>
+            <div class="edu-icon" style="background: transparent; padding: 0;">
+              <img src="./assets/lehman-logo.png" alt="CUNY Lehman College" style="width: 52px; height: 52px; object-fit: contain; border-radius: 10px;" />
+            </div>
             <div>
               <h3>Bachelor's Degree</h3>
               <p><strong>B.S. in Computer Science</strong></p>

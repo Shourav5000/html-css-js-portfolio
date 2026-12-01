@@ -568,25 +568,51 @@
 
       </div>
 
-      <div class="ai-projects-label" style="margin-top:3rem;">
+<div class="ai-projects-label" style="margin-top:3rem;">
         <span class="ai-badge work">💼 Work Projects</span>
       </div>
 
       <div class="work-projects-grid">
+        <!-- Aetna / CVS Health Work Project -->
+        <div class="work-project-card">
+          <div class="work-project-header">
+            <img src="./assets/aetna-logo.png" alt="Aetna CVS Health" class="work-logo" />
+            <div>
+              <h2 class="work-project-title">Clinical RAG &amp; Prior Auth Agents</h2>
+              <p class="work-project-company">Aetna (CVS Health) — Generative AI Engineer</p>
+            </div>
+          </div>
+          <p class="work-project-desc">
+            Enterprise Generative AI and multi-agent workflows on GCP for prior authorization automation, medical coding validation, and payer policy lookups. Built hybrid vector and GraphRAG pipelines over clinical data and BigQuery with HIPAA-compliant guardrails and clinician-in-the-loop review.
+          </p>
+          <div class="work-project-highlights">
+            <div class="work-highlight"><span class="highlight-icon">🤖</span><span>Multi-agent RAG workflows on Vertex AI, GKE &amp; Cloud Run</span></div>
+            <div class="work-highlight"><span class="highlight-icon">🔗</span><span>Hybrid vector + GraphRAG over clinical &amp; claims data</span></div>
+            <div class="work-highlight"><span class="highlight-icon">☁️</span><span>Event-driven Pub/Sub pipelines &amp; BigQuery migrations</span></div>
+            <div class="work-highlight"><span class="highlight-icon">🛡️</span><span>HIPAA security, PHI redaction &amp; clinician review gates</span></div>
+          </div>
+          <div class="work-project-tech">
+            <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>GCP</span>
+            <span>Vertex AI</span><span>GKE</span><span>BigQuery</span><span>Qdrant</span>
+            <span>PGVector</span><span>React</span><span>Docker</span>
+          </div>
+        </div>
+
+        <!-- Meta Work Project -->
         <div class="work-project-card">
           <div class="work-project-header">
             <img src="./assets/meta-logo.png" alt="Meta" class="work-logo" />
             <div>
               <h2 class="work-project-title">UIGen Platform</h2>
-              <p class="work-project-company">Meta (Facebook) — AI & LLM Systems</p>
+              <p class="work-project-company">Meta (Facebook) — AI &amp; LLM Systems</p>
             </div>
           </div>
           <p class="work-project-desc">Internal AI platform enabling engineering teams to deploy, run, and monitor ML models in production. Built Java/Spring Boot microservices with RAG-style retrieval and vector search for grounded, hallucination-resistant responses.</p>
           <div class="work-project-highlights">
-            <div class="work-highlight"><span class="highlight-icon">🤖</span><span>LLM productionization & inference APIs</span></div>
+            <div class="work-highlight"><span class="highlight-icon">🤖</span><span>LLM productionization &amp; inference APIs</span></div>
             <div class="work-highlight"><span class="highlight-icon">🔍</span><span>RAG + vector search integration</span></div>
             <div class="work-highlight"><span class="highlight-icon">☁️</span><span>AWS/GCP deployment with CI/CD</span></div>
-            <div class="work-highlight"><span class="highlight-icon">📊</span><span>Model monitoring & performance tuning</span></div>
+            <div class="work-highlight"><span class="highlight-icon">📊</span><span>Model monitoring &amp; performance tuning</span></div>
           </div>
           <div class="work-project-tech">
             <span>Java</span><span>Spring Boot</span><span>Python</span><span>REST APIs</span>
@@ -594,11 +620,12 @@
           </div>
         </div>
 
+        <!-- USPS Work Project -->
         <div class="work-project-card">
           <div class="work-project-header">
             <img src="./assets/usps-logo.jpg" alt="USPS" class="work-logo" />
             <div>
-              <h2 class="work-project-title">Admin Portal & SuperAdmin</h2>
+              <h2 class="work-project-title">Admin Portal &amp; SuperAdmin</h2>
               <p class="work-project-company">United States Postal Service — Backend Engineer</p>
             </div>
           </div>
@@ -612,6 +639,30 @@
           <div class="work-project-tech">
             <span>Java</span><span>Spring Boot</span><span>TypeScript</span><span>React.js</span>
             <span>Oracle DB</span><span>Redis</span><span>Docker</span><span>AWS</span><span>Jenkins</span>
+          </div>
+        </div>
+
+        <!-- SS&C Technologies Work Project -->
+        <div class="work-project-card">
+          <div class="work-project-header">
+            <img src="./assets/SSC-logo.jpg" alt="SS&C Technologies" class="work-logo" />
+            <div>
+              <h2 class="work-project-title">Healthcare Management Web Platform</h2>
+              <p class="work-project-company">SS&amp;C Technologies — Software Engineer Intern</p>
+            </div>
+          </div>
+          <p class="work-project-desc">
+            Web-based healthcare management platform built to streamline data querying and operational workflows for medical professionals. Combined Java backend services and RESTful APIs with responsive UI/UX improvements, query optimization, and input validation.
+          </p>
+          <div class="work-project-highlights">
+            <div class="work-highlight"><span class="highlight-icon">⚙️</span><span>Java backend components &amp; RESTful API integration</span></div>
+            <div class="work-highlight"><span class="highlight-icon">⚡</span><span>SQL query tuning for faster data retrieval</span></div>
+            <div class="work-highlight"><span class="highlight-icon">🛡️</span><span>Input validation &amp; sanitization against SQL injection</span></div>
+            <div class="work-highlight"><span class="highlight-icon">🎨</span><span>UI/UX homepage redesign for medical workflows</span></div>
+          </div>
+          <div class="work-project-tech">
+            <span>Java</span><span>JavaScript</span><span>REST APIs</span><span>SQL</span>
+            <span>MySQL</span><span>AWS</span><span>GitHub</span>
           </div>
         </div>
       </div>
